@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# hardhat
+artifacts/
+cache/
+ignition/deployments/
+
+# env
+.env
+
+# build
+dist/
+build/
+
+# system
+.DS_Store
