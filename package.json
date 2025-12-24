@@ -2,11 +2,15 @@
   "name": "Growfi",
   "version": "1.0.0",
   "type": "module",
+  "scripts": {
+    "deploy": "gh-pages -d frontend"
+  },
   "devDependencies": {
     "@nomicfoundation/hardhat-ignition": "^3.0.6",
     "@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
     "@types/node": "^22.19.3",
     "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "gh-pages": "^6.3.0",
     "hardhat": "^3.1.0",
     "typescript": "~5.8.0",
     "viem": "^2.43.3"
